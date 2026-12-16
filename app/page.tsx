@@ -3,7 +3,7 @@
 import { useState } from "react";
 import {
   ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, Menu, X,
-  Zap, Users, Swords, Flag, Radio, Shield, Globe2, Sparkles
+  Users, Swords, Flag, Radio, Sparkles
 } from "lucide-react";
 
 const chapters = [
